@@ -9,7 +9,7 @@ class Test_user_controller:
 
     def setup_method(self):
         self.client = TestClient(app)
-        self.prefix = "/api/V1.0/users"
+        self.prefix = "/api/V1/users"
 
     def assign_globals(self, mock_connect):
         mock_conn = MagicMock()
