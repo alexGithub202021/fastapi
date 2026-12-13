@@ -2,7 +2,7 @@ from fastapi import APIRouter, HTTPException, Request, Body, Response
 from ..service import user_service
 from ..core import state
 
-router = APIRouter(prefix="/api/V1/users", tags=["users"])
+router = APIRouter(prefix="/api/V1.0/users", tags=["users"])
 
 service = user_service.User_service()
 
